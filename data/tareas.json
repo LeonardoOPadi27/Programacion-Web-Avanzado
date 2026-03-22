@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "titulo": "Mate",
+    "descripcion": "suma y resta",
+    "categoria": "estudio",
+    "estado": "pendiente"
+  }
+]
